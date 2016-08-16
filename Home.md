@@ -9,8 +9,8 @@ web applications.
 
 A member of the programming team should:
 
-* Know the [[Basics of the Java Programming language|java]]
-* Should know how to write code [[using an editor, like Eclipse|eclipse]]
+* Know the [[Basics of the Java Programming language|Learning Java]]
+* Should know how to write code [[using an editor, like Eclipse|Installing Eclipse]]
 * Know how to [[write tests to verify code|testing]]
 * Know how to [[create code snapshots using Git|git]] (these *snapshots* are called "commits")
 * Know how to [[share code through Github|github]]
