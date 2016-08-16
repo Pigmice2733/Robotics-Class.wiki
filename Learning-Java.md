@@ -445,7 +445,7 @@ to learn to program in Java, without *programming in Java*. We
 recommend installing and using Eclipse on your home computer or
 laptop and trying out some of the things you learned.
 
-To install Eclipse, follow [[these instructions|eclipse]].
+To install Eclipse, follow [[these instructions|Installing Eclipse]].
 
 # Summary
 
