@@ -5,7 +5,7 @@ Great! The skills you learn here will carry you to learning other
 computer languages and building other projects, like smart phone and
 web applications.
 
-# Summary
+---------
 
 A member of the programming team should:
 
