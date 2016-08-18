@@ -74,3 +74,47 @@ able to follow along with the rest of our instructions for
 downloading our project code.
 
 ![img](http://howardabrams.com/pigmice/00-getting-started/eclipse-5.png)
+
+# Connect to Issue Tracker
+
+Eclipse has the ability to connect to the Issues we create in our Github repository. This gives us the following features:
+* See what needs to be done from our editor instead of going to the web site
+* Change tasks (like assignments and updates)
+* By *Activating Task*, Eclipse can show only the files that pertain to the task
+* See more features at [online support site](http://www.eclipse.org/mylyn/start/)
+
+Let's show you how to connect your Eclipse installation to our Issues.
+
+First, let's install the connect. Select **Help > Install New Software...**
+![](http://imgur.com/yDwQ6YV.jpg)
+
+Click the **Add** button and enter the following URL: `http://download.eclipse.org/egit/github/updates/`
+![](http://imgur.com/jlRCZ1s.jpg)
+
+You can give it any name that you want. Select the *Collaboration* toggle button and click **Next**:
+![](http://imgur.com/z4oZlQJ.jpg)
+
+Just work your way through the installation dialogs until you are complete. 
+
+If the **Task List** isn't already displayed, show it via the **Window > Show View** menu:
+![](http://imgur.com/LOPEW2R.jpg)
+
+The **Task List** will be empty at first. We need to add a *repository connections* to our Github project. Click the top-left icon and select **Add Repository...** from the pull-down menu. You will need to do this for each Github project you wish to track:
+![](http://imgur.com/UeM3puJ.jpg)
+
+All of ours will be a **Github Issues** type:
+![](http://imgur.com/eTugAKA.jpg)
+
+Let's begin by joining the Bunnybot Simulator project. Enter `https://github.com/Pigmice2733/bunnybot-machines` for the **Server** (the Label can be anything you wish), and enter your credentials:
+![](http://imgur.com/8jm3E9q.jpg)
+
+You might want to have it save your password. With a repository connection, you will have one or more *displays* of the issues. They call them *queries*. Since you'll need to enter one, let's display all the Open Issues. Call the **Title** something like "All" or "All Open" and deselect the "Close" checkbox:
+![](http://imgur.com/P6scSty.jpg)
+
+You could have a list of just the ones assigned to use by entering in your user name:
+![](http://imgur.com/TBNAsXQ.jpg)
+
+What does it look like when you have it done? Kinda like this:
+![](http://imgur.com/KhrZSVV.jpg)
+
+Now that you have it installed, learn how to use it with this [comprehensive tutorial](http://www.tasktop.com/mylyn/tutorial), or this [quick video overview](https://www.youtube.com/watch?v=IEyjpDrHCjc).
