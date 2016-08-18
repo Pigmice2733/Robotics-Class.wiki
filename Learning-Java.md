@@ -447,6 +447,8 @@ laptop and trying out some of the things you learned.
 
 To install Eclipse, follow [[these instructions|Installing Eclipse]].
 
+Once you have learned the basics, you'll need to practice writing code. Perhaps you want to join the Pigmice Team on [[exercism.io][Using Exercism.io]].
+
 # Summary
 
 What have we learned so far?
