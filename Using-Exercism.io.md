@@ -75,7 +75,7 @@ This remembers what project needs to be fixed, and downloads it to `~/exercism/j
 
 Using a Mac? You can use a shortcut shown in this screenshot:
 
-![Screenshot of Finder and Terminal](http://imgur.com/Qu9WDVn)
+![Screenshot of Finder and Terminal](http://imgur.com/Qu9WDVn.jpg)
 
 ## Notice the Test Fails
 
@@ -85,17 +85,17 @@ To get the supporting libraries (as well as to see if you code works), type the 
 
 ## Configure and Integrate with Eclipse
 
-To get the tests working, you'll want to integrate it with Eclipse. First, start with the **Terminal**:
+To get the tests working, you'll want to integrate it with Eclipse. The **Neon** release comes with Gradle support, otherwise, you'll need to [install it](https://marketplace.eclipse.org/content/gradle-integration-eclipse). Next, start with the **Terminal**:
 
     gradle eclipse
 
 Next, start Eclipse, and select **File > Import...**, and then select "Existing Projects Into Workspace" as import source:
 
-![Eclipse Screenshot](http://imgur.com/y5qIa9Q)
+![Eclipse Screenshot](http://imgur.com/y5qIa9Q.jpg)
  
 Click the **Browse...* button and find the directory/folder containing the exercise fetched. Should look something like:
 
-![](http://imgur.com/siGbMTu)
+![](http://imgur.com/siGbMTu.jpg)
 
 Finally, hit the button labeled **Finish**. It will create a project for Eclipse that will be probably be red with Problems. That is because the tests are failing to compile.
 
