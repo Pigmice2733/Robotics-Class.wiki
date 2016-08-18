@@ -447,7 +447,11 @@ laptop and trying out some of the things you learned.
 
 To install Eclipse, follow [[these instructions|Installing Eclipse]].
 
-Once you have learned the basics, you'll need to practice writing code. Perhaps you want to join the Pigmice Team on [[exercism.io][Using Exercism.io]].
+Once you have learned the basics, you'll need to practice writing code. Perhaps you might find the following useful:
+* [CodingBat projects](http://codingbat.com/java) has simple problems and an online environment
+* [Project Euler](https://projecteuler.net/) are math-oriented problems without any structure
+* [CodinGame](http://codingame.com) are interactive, graphical-like problems with an online environment
+* [[exercism.io][Using Exercism.io]] has medium-difficulty problems but has an environment that solicits feedback on style and approach.
 
 # Summary
 
