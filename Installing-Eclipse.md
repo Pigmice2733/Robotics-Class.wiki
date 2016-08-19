@@ -111,7 +111,7 @@ Let's begin by joining the Bunnybot Simulator project. Enter `https://github.com
 You might want to have it save your password. With a repository connection, you will have one or more *displays* of the issues. They call them *queries*. Since you'll need to enter one, let's display all the Open Issues. Call the **Title** something like "All" or "All Open" and deselect the "Close" checkbox:
 ![](http://imgur.com/P6scSty.jpg)
 
-You could have a list of just the ones assigned to use by entering in your user name:
+You could have a list of just the ones assigned to you by entering in your user name:
 ![](http://imgur.com/TBNAsXQ.jpg)
 
 What does it look like when you have it done? Kinda like this:
