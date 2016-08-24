@@ -117,4 +117,4 @@ You could have a list of just the ones assigned to you by entering in your user 
 What does it look like when you have it done? Kinda like this:
 ![](http://imgur.com/KhrZSVV.jpg)
 
-Now that you have it installed, learn how to use it with this [comprehensive tutorial](http://www.tasktop.com/mylyn/tutorial), or this [quick video overview](https://www.youtube.com/watch?v=IEyjpDrHCjc).
+Now that you have it installed, learn how to use it with this [comprehensive tutorial](http://www.tasktop.com/mylyn/tutorial), or this [quick video overview](https://www.youtube.com/watch?v=IEyjpDrHCjc) and follow along with our [[Using Eclipse]] guide.
