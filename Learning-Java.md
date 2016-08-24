@@ -440,14 +440,25 @@ Google for the question&#x2026; yes, we use search engines all the time.
 
 # Getting Started on Programming
 
+I have some ideas how to make you a better programmer... let me explain my point by use of an analogy. Do you want to learn to ride a unicycle? What if I gave you a list of unicycle facts, like:
+
+* A unicycle is a vehicle that connects with the ground with a single wheel
+* The most common variation has a frame with a saddle
+* Feet connect to pedal-driven direct drive
+* Wheel designed so the axle is a fixed part of the hub
+* Frame sits on top of the axle bearings, while the cranks attach to the ends of the axle
+* Patents for unicycles published in 1869 by Frederick Myers and in 1881 by Battista Scuri.
+* Lacking mechanical brakes, stopping requires controlling the wheel through the direct drive.
+
+There! You now know how to ride a unicycle. Right? Yeah, not Really... I can talk facts all night...but all the facts in the world won't get you riding a unicycle.
+
+Same with programming. You must *do it* to *learn it*.
+
 While the CodeCademy site is nice to learn, you really won&rsquo;t be able
 to learn to program in Java, without *programming in Java*. We
-recommend installing and using Eclipse on your home computer or
-laptop and trying out some of the things you learned.
+recommend [[installing Eclipse][Installing Eclipse]] and [[getting a bit proficient with it][[Using Eclipse]] on your home computer or laptop and trying out some of the things you learned.
 
-To install Eclipse, follow [[these instructions|Installing Eclipse]].
-
-Once you have learned the basics, you'll need to practice writing code. Perhaps you might find the following useful:
+So, once you have learned the basics, you'll need to practice writing code. Perhaps you might find the following useful:
 * [CodingBat projects](http://codingbat.com/java) has simple problems and an online environment
 * [Project Euler](https://projecteuler.net/) are math-oriented problems without any structure
 * [CodinGame](http://codingame.com) are interactive, graphical-like problems with an online environment
