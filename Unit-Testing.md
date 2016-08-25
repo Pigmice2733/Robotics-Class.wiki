@@ -180,6 +180,69 @@ why.
 
 ![img](http://imgur.com/y5LTvBA.jpg)
 
+# Mocks
+
+If all of your methods are self-contained, testing is quite straight-forward. But this isn't always possible. Let's suppose we wanted to have a `scan` method for our `Robot`. It would rotate 360°, but stop in a particular direction if our onboard camera (eyes) see a ball in that direction. Our code could look like:
+
+```java
+	void scan_state() {
+		for (int d = 0; d < 360; d += 10) {
+			turn(10);
+
+			if (eyes.ballDistance() > 0) {
+				return;
+			}
+		}
+	}
+```
+
+Hopefully, you have seen that `for` loop syntax already. But we are running the `turn(10)` statement 36 times (0 to 360 skipping by 10s), and we ask or `eyes` about a `ballDistance`, and if it returns a value greater than 0, then we see something, and we `return` leaving our Robot's `direction` pointing at that ball. Simple enough.
+
+But `eyes` is coming from another class, `CameraSensor`:
+
+    CameraSensor eyes = new CameraSensor();
+
+And an important feature of writing tests is to test only *that one function* and not everything. Besides, we will want to a few tests. One where the `CameraSensor` finds a ball, and others where it doesn't.
+
+To do this, we will create a fake, testing-only version of `CameraSensor` that we can control:
+
+```java
+	CameraSensor camera = mock(CameraSensor.class);
+```
+
+The `mock` function comes from a project called [Mockito](http://mockito.org/), and it returns a *frankenstein-like creation* that makes our `Robot` *think* it has a valid `CameraSensor`. Now we just have to tell it how it should behave:
+
+```java
+	when(camera.ballDistance()).thenReturn(0);
+```
+
+This reads: when the `camera.ballDistance()` is called, always have it return `0`. Then we can make sure that our test verifies the direction of the robot is back to its original direction (since it went all the way around 360 degrees). Here is the complete
+
+```java
+	public void testScan_State_Broken() {
+		Robot wizzie = new Robot("wiz", 0, 0, 45);  // Pointing at 45°
+
+		CameraSensor camera = mock(Sensor.class);
+		when(camera.ballDistance()).thenReturn(0);
+
+		wizzie.eyes = camera;   // This allows `wizzie` to use the camera
+
+		// If the sensor we gave Wizzie is broken (always returns 0),
+		// then we should expect to have wizzie have the same direction:
+		wizzie.scan_state();
+
+		assertEquals(45, wizzie.direction);   // Still pointing at 45°?
+	}
+```
+
+**Note:** We have to make sure that we import the Mockito fun, by adding the following at the *top* of our Test class:
+
+```java
+import static org.mockito.Mockito.*;
+```
+
+Hopefully, that isn't too confusing.
+
 # Some Advice
 
 Keep in mind that tests not only help current code, they help
