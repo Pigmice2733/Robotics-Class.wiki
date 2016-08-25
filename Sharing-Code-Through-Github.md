@@ -5,3 +5,19 @@ Before we upload and share our code with github we want to make sure all our cod
 
 
 
+Go to the Git Staging tab, if you don't already have that open in the menu bar go to Window > Show View > Other > Git > Git Staging. This will show up with a list of un-pushed classes. The classes with a `>` symbol in front of it are the ones that you have been working on and will probably . Drag the ones you want to commit to the second box. You always want to include a commit message to explain what you changed. If you are solving a specific issue, type the issue name first. Keep the first line very short, skip a line, and then elaborate if needed. 
+
+
+
+You have a choice to commit or to commit and push. Commiting will save your changes, but only you can see them. You often want to commit in small chunks because it will save your commits. Meaning if something goes wrong you can go to one of those commits as a earlier version. By pushing you are uploading your code to github so everyone on your team can see and use your code. 
+
+
+
+By pushing, your can now see your commit on github. 
+
+
+
+After pushing your code, if you are finished with an issue assigned to you, make sure to close the issue. 
+
+
+
