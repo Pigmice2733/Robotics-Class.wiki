@@ -85,7 +85,7 @@ then write a function as a *test*. These look like this:
         someRobot.move(10);
         assertEquals(10, someRobot.x);
         assertEquals( 0, someRobot.y);
-        assertEquals( 0, someRobot.direction);
+        assertEquals( 0, someRobot.direction); // Just to make sure!
     }
 ```
 
@@ -114,6 +114,57 @@ A minimal JUnit test case class look like:
 different approach, but I like both versions but for different reasons.
 For this tutorial, we'll stick to version 3, but Eclipse will offer
 to help with either.
+
+Let's see how good our `move` code is. Here is our current test case:
+
+```java
+package org.usfirst.frc.team2733.machines;
+import junit.framework.TestCase;
+
+public class RobotTest extends TestCase {
+	public void testMoveRight() {
+		Robot someRobot = new Robot("bob", 0, 0, 0);
+		someRobot.move(10);
+		assertEquals(10, someRobot.x);
+		assertEquals(0, someRobot.y);
+		assertEquals(0, someRobot.direction);
+	}
+
+	public void testMoveUp() {
+		Robot someRobot = new Robot("bob", 0, 0, 90);
+		someRobot.move(10);
+		assertEquals(0, someRobot.x);
+		assertEquals(10, someRobot.y);
+		assertEquals(90, someRobot.direction);
+	}
+}
+```
+
+Here we move the robot to the right (with the direction pointed to 0°), and another test to move the robot "up" (where the direction is 90°). Running the JUnit runner so that:
+
+    junit.framework.AssertionFailedError: expected:<0> but was:<-4>
+	at junit.framework.Assert.fail(Assert.java:47)
+	at junit.framework.Assert.failNotEquals(Assert.java:282)
+	at junit.framework.Assert.assertEquals(Assert.java:64)
+	at junit.framework.Assert.assertEquals(Assert.java:201)
+	at junit.framework.Assert.assertEquals(Assert.java:207)
+	at org.usfirst.frc.team2733.machines.RobotTest.testMoveUp(RobotTest.java:42)
+
+Looking at the line number given, we have the line that makes this assertion:
+
+    assertEquals(0, someRobot.x);
+
+Why is this the case? Clearly we have a bug in our program and writing tests helped us realize that our `move` method is incorrect. (In case you are wondering, the bug is that `Math.sin()` and `Math.cos()` operate on *radians*, not *degrees*, like we are passing in. We need to correct the function to look like:
+
+```java
+	void move(int amount) {
+		double rads = Math.toRadians(direction);
+		x += Math.cos(rads) * amount;
+		y += Math.sin(rads) * amount;
+	}
+```
+
+Now our test pass. However, we should verify that by writing a function where the direction is 45 degrees, and maybe -72!
 
 # Eclipse Knows JUnit
 
