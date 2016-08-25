@@ -121,13 +121,13 @@ That's right, Eclipse knows about JUnit. To kick off your test suite,
 right-click on a test file, and select **Run As > JUnit Test**, and if
 they all pass, you'll see a big green bar:
 
-![img](eclipse-good-junit.png)
+![img](http://imgur.com/oUSDQfE.jpg)
 
 But if any fail, you'll see a big red bar, and each failing test
 will be highlighted, and selecting that failed test will explain
 why.
 
-![img](eclipse-bad-junit.png)
+![img](http://imgur.com/y5LTvBA.jpg)
 
 # Some Advice
 
