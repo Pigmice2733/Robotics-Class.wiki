@@ -4,7 +4,13 @@ Being able to share code is the primary use for github. Since code is often bein
 Always begin your work session by pulling code, and sometimes periodically during you writing code if you know other people are also pushing and uploading code. 
 In the package explorer tab, right click on your project (this is the top level) > Team > Pull. If everything is up to date it will send a little message, or it will add in any new code your team mates have pushed. 
 
-![](http://imgur.com/a/Zgmsp)
+<object width="425" height="350">
+  <param name="movie" value="http://imgur.com/a/Zgmsp" />
+  <param name="wmode" value="transparent" />
+  <embed src="http://imgur.com/a/Zgmsp"
+         type="application/x-shockwave-flash"
+         wmode="transparent" width="425" height="350" />
+</object>
 
 ## Committing and Pushing 
 Before we upload and share our code with github we want to make sure all our code and tests work. You can quickly check your test by clicking on your test in the outline tab. You can quickly hold down the option, command, and x keys. Then click the t key. You can also right click > Run As > J-Unit Test. As long as your console is correct and the J-Unit test bar is green you are ready to continue. 
