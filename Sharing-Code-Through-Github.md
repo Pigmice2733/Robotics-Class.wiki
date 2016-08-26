@@ -33,3 +33,5 @@ If two people are working on the same bit of code, they are probably going to co
 
 ## Squashing Commits 
 If you have multiple commits but haven't pushed them yet. You can squash them into a single commit which you can then upload. This is often helpful if you are working on an issue and want one commit to upload and finish the issue. 
+
+See More on the "bit about git" page
