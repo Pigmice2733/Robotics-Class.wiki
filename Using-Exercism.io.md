@@ -106,3 +106,11 @@ Work on your project, and *right-click* on the project and select **Run As > JUn
 When the tests pass, submit it by typing the following into the **Terminal** program at the top of the project folder/directory:
 
     exercism submit
+
+# Summary
+
+Now, grab the next project like:
+
+    exercism fetch java
+
+And you should end up with an `ETL` project. If you have trouble solving it, check out [this article](http://howardabrams.com/pigmice/06-building-teams/solving-etl.html) written by one of the mentors.
