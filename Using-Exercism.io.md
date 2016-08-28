@@ -113,4 +113,4 @@ Now, grab the next project like:
 
     exercism fetch java
 
-And you should end up with an `ETL` project. If you have trouble solving it, check out [this article](http://howardabrams.com/pigmice/06-building-teams/solving-etl.html) written by one of the mentors.
+And you should end up with an `ETL` project. If you have trouble solving it, check out [this article](http://howardabrams.com/pigmice/06-building-teams/solving-etl.html) written by one of the mentors. Also, there is [this article](http://howardabrams.com/pigmice/06-building-teams/solving-dna.html) for a way to solve the third problem (on DNA encoding).
