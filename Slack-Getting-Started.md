@@ -57,7 +57,7 @@ The following came from one of the mentors:
 
 It all starts with an email&#x2026;
 
-![img](//i.imgur.com/RYEQHBY.png)
+![Welcome email](http://i.imgur.com/RYEQHBY.png)
 
 Give you email address to one of the Pigmice team leaders or click
 [this link](https://slack.com/signin/find) and type `The Pigmice` into the search field. Either way,
@@ -99,7 +99,7 @@ According to [Getting the Most out of Slack](https://slackhq.com/11-useful-tips-
 shortcut keys, like **Control-K** (or **Command-K** on the Mac) to
 quickly go to any channel (see all shortcuts with **Control-?**
 
-![img](//cdn-images-1.medium.com/max/400/1*SeVFSushrQVT8lHLZvxZPA.png)
+![img](http://cdn-images-1.medium.com/max/400/1*SeVFSushrQVT8lHLZvxZPA.png)
 
 **Who needs me?** When people want you to pay attention to something,
 they just need to mention you by name (do this by beginning their
@@ -172,7 +172,7 @@ channel that is private and requires an invite to join, private
 conversations may not actually foster the dialog and information
 sharing a team needs.
 
-![img](//cdn-images-1.medium.com/max/400/1*uSGuPfuL9VTt274JVFY7ng.png)
+![img](http://cdn-images-1.medium.com/max/400/1*uSGuPfuL9VTt274JVFY7ng.png)
 
 **Organizing my responses&#x2026;** Every message, file and comment can be
 starred. While catching up, add stars to anything you need to reply
