@@ -63,9 +63,7 @@ Give you email address to one of the Pigmice team leaders or click
 [this link](https://slack.com/signin/find) and type `The Pigmice` into the search field. Either way,
 you will need to be approved before you can join.
 
-Next, use your browser to [read the Slack messages](https://pigmice.slack.com/). We recommend
-that you may want to get the Slack App for your smart phone if you
-have one, as that makes it easy to keep up to date with the activity.
+You can either use your browser to [read the Slack messages](https://pigmice.slack.com/), have it as an app on your computer, or, as we recommend, there's a Slack App for your smart phone. You can make slack messages like text messages so you can be up to date and respond quickly. 
 
 Check out [the Slack preferences](https://pigmice.slack.com/account/settings), especially the [Notifications](https://pigmice.slack.com/account/notifications)
 setting and adjust it. Under the **Email Notifications** setting, you
@@ -113,6 +111,10 @@ lets you search for words (type **Control-F**). The search works over
 all channels. The search field also lets you add [search modifiers](https://slack.zendesk.com/hc/en-us/articles/202528808-Using-Search-Modifiers). My
 personal favorite is `on:week` to just search words mentioned since
 Sunday.
+
+**I can't remember everyone's usernames!** There's an easy way so instead of showing everyone's usernames it will show their actually name. So much easier to remember! Go to your personal preferences. Under display options, click the box next to Display real names. 
+
+![img](http://cdn-images-1.medium.com/max/400/1*SeVFSushrQVT8lHLZvxZPA.png)
 
 # Writing
 
