@@ -114,7 +114,7 @@ Sunday.
 
 **I can't remember everyone's usernames!** There's an easy way so instead of showing everyone's usernames it will show their actually name. So much easier to remember! Go to your personal preferences. Under display options, click the box next to Display real names. 
 
-![img](http://cdn-images-1.medium.com/max/400/1*SeVFSushrQVT8lHLZvxZPA.png)
+![img](https://s18.postimg.org/opmzjy1rd/Untitled.png)
 
 # Writing
 
