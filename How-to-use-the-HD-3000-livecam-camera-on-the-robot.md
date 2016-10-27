@@ -2,8 +2,10 @@
 2. Turn on the robot and connect to it.
 3. Search http://172.22.11.2 in the browser and check the name of the camera. It should be in the form of camX where X is a positive integer.
 4. Add this code to the Robot class: 
+
     CameraServer server;
 5. Add this code to the init() method in the Robot class: 
+
     server = CameraServer.getInstance();
     server.setQuality(50);
     server.startAutomaticCapture("camX");
